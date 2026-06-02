@@ -1,0 +1,19 @@
+#btn-aumentador {
+    background-color: bisque;
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+#btn-decrementador {
+    background-color: bisque;
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+#titulo-incre {
+    background-color: black;
+}
