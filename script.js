@@ -23,6 +23,7 @@ botonIncremento.addEventListener('click', function() {
     tituloIncre.innerHTML = contador1;
     if(contador1 % 10 == 0) {
         botonIncremento.style.backgroundColor = getRandomColor();
+        tituloIncre.style.backgroundColor = getRandomColor();
     }
 });
 
@@ -31,5 +32,6 @@ botonDecremento.addEventListener('click', function() {
     tituloIncre.innerHTML = contador1;
     if(contador1 % -10 == 0) {
         botonDecremento.style.backgroundColor = getRandomColor();
+        tituloIncre.style.backgroundColor = getRandomColor();
     }
 });
